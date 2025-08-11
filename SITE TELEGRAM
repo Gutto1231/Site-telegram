@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Telegram</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        .container {
+            max-width: 500px;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.2em;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        a.button {
+            display: inline-block;
+            padding: 15px 25px;
+            font-size: 1.2em;
+            color: white;
+            background: #0088cc;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        a.button:hover {
+            background: #006699;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Entre no nosso Grupo Exclusivo</h1>
+        <p>Conteúdo VIP e atualizações em primeira mão.</p>
+        <a href="https://t.me/seu_link_aqui" target="_blank" class="button">Acessar Agora</a>
+    </div>
+</body>
+</html>
